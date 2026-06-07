@@ -23,3 +23,5 @@ const NotePage = async ({ params }: { params: Promise<{ id: string }> }) => {
     </div>
   )
 }
+
+export default NotePage
